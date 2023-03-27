@@ -7,3 +7,8 @@ Welcome to the math wiki!
 > you are make a game for kids, describe a success picture when children answer correct
 
 > you are make a game for kids, describe a success picture when children answer incorrect
+
+
+# Resources
+
+* https://uk.ixl.com/maths/year-1/are-there-enough
