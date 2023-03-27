@@ -2,6 +2,8 @@ Welcome to the math wiki!
 
 # Prompts
 
+> you are making a math book for 6 year olds kids, give me outline of book
+
 > you are make a game for kids, describe a success picture when children answer correct
 
 > you are make a game for kids, describe a success picture when children answer incorrect
