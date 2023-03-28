@@ -11,8 +11,10 @@ you are making a math book for 6 year olds kids, give me funny and a bit challen
 subtraction like this 
 
 """
-funny, attractive title:
-
+title: Sharing is Caring
+content: 
+Samantha and Jack are classmates who love to share their snacks during recess. Samantha has 3 apples and her friend Jack gives her 2 more.
+How many apples does Samantha have in total?
 """
 ```
 
