@@ -7,7 +7,8 @@ Welcome to the math wiki!
 > Create quiz
 
 ```
-you are making a math book for 6 year olds kids, give me funny and a bit challenging problem about subtraction like this 
+you are making a math book for 6 year olds kids, give me funny and a bit challenging problem about
+subtraction like this 
 
 """
 funny, attractive title:
