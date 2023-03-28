@@ -4,6 +4,13 @@ Welcome to the math wiki!
 
 > you are making a math book for 6 year olds kids, give me outline of book
 
+> you are making a math book for 6 year olds kids, give me funny and a bit challenging problem about subtraction like this 
+
+```
+funny, attractive title:
+
+```
+
 > you are make a game for kids, describe a success picture when children answer correct
 
 > you are make a game for kids, describe a success picture when children answer incorrect
